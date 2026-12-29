@@ -3,11 +3,11 @@
     "mobile-nixos": {
       "flake": false,
       "locked": {
-        "lastModified": 1798370058,
-        "narHash": "sha256-S8aoZNvzrF4tNAMNz0TzbOu9+wwKveTgsRqZprF1IbU=",
+        "lastModified": 1798558188,
+        "narHash": "sha256-JR3Ca6TEWcPNMRBcBgXq1rjeNQzCzVjxs9IAU8q3k0Q=",
         "owner": "FZDSLR",
         "repo": "mobile-nixos",
-        "rev": "ffff4d12137a1a9018af10e0c82287ed8d09aeb6",
+        "rev": "b652f25f0d2b4802267d3dfcbc161ae256fd0334",
         "type": "github"
       },
       "original": {
@@ -19,11 +19,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1798271609,
-        "narHash": "sha256-RyqXT19cGiIB62mtaHsO+FqelbvC+LbF0q211xQyCxY=",
+        "lastModified": 1798465808,
+        "narHash": "sha256-5MIUMnEVzI7fB5zVYtp7fVQCyDzDlwexov826oEZs/E=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "08188e72276848880a783b2a36619fe3766f3173",
+        "rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
         "type": "github"
       },
       "original": {
